@@ -1,0 +1,6 @@
+Model,Summary,SOP_Year,Cost_Target,Cost_Actual,Weight_Target,Weight_Actual,FE_Target,FE_Actual,CdA_Target,CdA_Actual,Hinkai_Completed,Hinkai_Pending,Trial_Completed,Trial_Pending,Sourcing_Completed,Sourcing_Pending,Common_Completed,Common_Pending,Issues
+Brezza,Compact SUV focusing on urban efficiency and aerodynamics,2025,850000,865000,1270,1285,18.5,18.1,0.84,0.86,4,2,3,1,5,1,4,1,Delay in rear latch supplier approval
+Ertiga,Family MUV with focus on comfort and space,2024,950000,960000,1240,1255,20.1,19.8,0.89,0.90,3,1,2,2,3,2,2,3,HVAC vent noise during test
+Ciaz,Premium sedan focused on refinement and fuel efficiency,2026,1050000,1060000,1180,1192,21,20.7,0.83,0.84,5,0,3,1,4,2,4,0,Seat trim mismatch on pilot batch
+Baleno,Premium hatchback with youthful design and performance,2025,750000,760000,960,965,22,21.8,0.78,0.79,3,1,2,2,4,2,3,1,Paint flake on rear door
+Fronx,Crossover variant focusing on safety and sport styling,2026,880000,895000,1090,1105,19.2,18.9,0.81,0.82,4,2,3,1,2,4,5,1,Supplier delay for alloy wheel mold

@@ -1,0 +1,18 @@
+Model,Task,Start,Duration,ActualStart,ActualDuration,PlanShape,ActualShape
+Brezza,Concept,0,1,0,1,triangle,circle
+Brezza,Design,1,2,1,2,triangle,circle
+Brezza,Tooling,3,2,3,2.5,arrow,circle
+Brezza,PP Trial,5,1,5.5,1,triangle,circle
+Ertiga,Concept,0,1,0,1,triangle,circle
+Ertiga,Design,1,2,1,2,triangle,circle
+Ertiga,PP Trial,4,1,5,1.5,triangle,circle
+Ciaz,Concept,0,1,0,1,triangle,circle
+Ciaz,Design,1,2,1,2,triangle,circle
+Ciaz,PP Trial,4,1,5,1.5,triangle,circle
+Baleno,Concept,0,1,0,1,triangle,circle
+Baleno,Tooling,2,2,2,2,arrow,circle
+Baleno,PP Trial,5,1,5.5,1,triangle,circle
+Fronx,Concept,0,1,0,1,triangle,circle
+Fronx,Design,1,2,1,2,triangle,circle
+Fronx,Tooling,3,2,3,2.5,arrow,circle
+Fronx,PP Trial,5,1,5.5,1,triangle,circle
